@@ -1,0 +1,18 @@
+{
+  "name": "screenshotter",
+  "version": "1.0.0",
+  "description": "CLI tool to screenshot all pages of a website",
+  "main": "index.js",
+  "bin": {
+    "screenshotter": "./index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "playwright": "^1.45.0",
+    "slugify": "^1.6.6"
+  }
+}
